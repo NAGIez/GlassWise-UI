@@ -4,7 +4,32 @@
 
 Посмотреть всё сразу: открыть `demo.html` в браузере. Тема меняется кнопкой справа в шапке.
 
-![GlassWise UI, тёмная тема](docs/screenshot.png)
+![GlassWise UI, светлая тема](docs/light-page.png)
+
+## Как выглядит
+
+| Светлая тема | Тёмная тема |
+|---|---|
+| ![](docs/light-page.png) | ![](docs/dark-page.png) |
+| ![Кнопки](docs/light-buttons.png) | ![Кнопки](docs/dark-buttons.png) |
+| ![Метки](docs/light-chips.png) | ![Метки](docs/dark-chips.png) |
+| ![Списки и карточки](docs/light-lists.png) | ![Списки и карточки](docs/dark-lists.png) |
+| ![Настройки](docs/light-settings.png) | ![Настройки](docs/dark-settings.png) |
+| ![Поля](docs/light-fields.png) | ![Поля](docs/dark-fields.png) |
+
+**Выпадающий список** вместо системного `<select>`:
+
+![Меню](docs/light-menu.png)
+
+**Окно снизу** и **уведомление с кнопкой «Вернуть»**:
+
+![Окно снизу](docs/light-sheet.png)
+
+![Уведомление](docs/light-toast.png)
+
+**На телефоне** (тёмная тема):
+
+<img src="docs/dark-mobile.png" width="320" alt="На телефоне">
 
 ## Состав
 
